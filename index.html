@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="/src/styles.css" />
+    <link rel="icon" type="image/png" href="/src/assets/icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mechvibes Reborn</title>
+    <script type="module" src="/src/main.ts" defer></script>
+  </head>
+
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <div class="brand">
+          <img src="/src/assets/icon.png" alt="" />
+          <div>
+            <h1>Mechvibes Reborn</h1>
+            <p>Hai Nguyen and quomy</p>
+          </div>
+        </div>
+
+        <div class="top-actions">
+          <button class="icon-button" id="theme-toggle" type="button" aria-label="Dark comfort">
+            <span class="theme-glyph"></span>
+          </button>
+          <button class="burger" id="menu-toggle" type="button" aria-label="Menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </header>
+
+      <nav class="compact-menu" id="compact-menu" aria-hidden="true">
+        <label class="switch-row">
+          <span>
+            <strong>Muted</strong>
+          </span>
+          <input id="mute-toggle" type="checkbox" />
+        </label>
+        <label class="switch-row">
+          <span>
+            <strong>Auto start</strong>
+          </span>
+          <input id="autostart-toggle" type="checkbox" />
+        </label>
+        <div class="menu-meta">
+          <span>Version</span>
+          <strong id="app-version">v0.1.0</strong>
+        </div>
+        <button class="menu-action" id="update-button" type="button">Check update</button>
+        <span class="menu-note" id="update-status">Ready</span>
+        <div class="menu-divider"></div>
+        <button class="menu-action" id="open-packs-site" type="button">Get sound packs</button>
+        <button class="menu-action" id="open-packs-folder" type="button">Open packs folder</button>
+        <span class="menu-note" id="custom-packs-meta">Custom packs: 0</span>
+      </nav>
+
+      <section class="control-surface">
+        <div class="sound-key" id="sound-key">
+          <span id="sound-key-label">Mechvibes</span>
+        </div>
+
+        <div class="field">
+          <span>Sound pack</span>
+          <div class="pack-select" id="pack-select">
+            <button
+              class="pack-select-button"
+              id="pack-select-button"
+              type="button"
+              aria-haspopup="listbox"
+              aria-expanded="false"
+            >
+              <span id="pack-select-label">Loading...</span>
+              <span class="select-arrow"></span>
+            </button>
+            <div class="pack-select-popover" id="pack-select-popover" aria-hidden="true">
+              <input id="pack-search" type="search" autocomplete="off" placeholder="Search" aria-label="Search sound pack" />
+              <div class="pack-options" id="pack-options" role="listbox"></div>
+            </div>
+          </div>
+        </div>
+
+        <label class="field range-field">
+          <span>Volume <strong id="volume-value">50</strong></span>
+          <input id="volume" type="range" min="0" max="100" value="50" step="1" />
+        </label>
+      </section>
+    </main>
+  </body>
+</html>

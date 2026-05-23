@@ -1,0 +1,28 @@
+{
+  "name": "mechvibes-reborn",
+  "private": true,
+  "version": "0.1.0",
+  "productName": "Mechvibes Reborn",
+  "description": "A lightweight Tauri rebuild of Mechvibes.",
+  "authors": ["Hai Nguyen", "quomy"],
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2",
+    "@tauri-apps/plugin-autostart": "^2.5.1",
+    "@tauri-apps/plugin-opener": "^2",
+    "howler": "^2.2.4"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "@types/howler": "^2.2.13",
+    "typescript": "~5.6.2",
+    "vite": "^6.0.3"
+  }
+}
